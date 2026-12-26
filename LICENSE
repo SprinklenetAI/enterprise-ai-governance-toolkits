@@ -1,0 +1,20 @@
+Enterprise AI Governance Toolkits
+Copyright 2026 Sprinklenet
+
+This repository uses a dual-license structure separating data and documentation
+content from automation and validation code:
+
+1. Content License (CC-BY-4.0):
+   All workbooks, CSV spreadsheets, Excel (.xlsx) workbooks, JSON datasets,
+   Markdown reference guides, and repository documentation under data/,
+   guides/, and README.md are licensed under the Creative Commons Attribution
+   4.0 International Public License (CC-BY-4.0). See LICENSE-CONTENT for the
+   full license text.
+
+2. Code License (Apache-2.0):
+   All validation scripts, automation utilities, and continuous integration
+   workflows under scripts/ and .github/ are licensed under the Apache License,
+   Version 2.0 (Apache-2.0). See LICENSE-CODE for the full license text.
+
+Attribution requirements and commercial platform boundary notices appear in
+NOTICE.

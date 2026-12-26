@@ -1,0 +1,30 @@
+Group,Field,What to Record,Allowed Values,M-25-21 Basis
+Identification,Use Case ID,"The identifier the agency assigns so the use case can be tracked across inventories, determinations, and waivers.",,"Section 3(a)(i)(F)(5), central tracking of high-impact use cases and determinations"
+Identification,Use Case Name,A plain-language name a member of the public would understand.,,"Section 3(b)(v), public version of the inventory"
+Identification,Component and Office,"The bureau, component, or office that owns the use case.",,Section 3(b)(v)
+Identification,Accountable Official,The official accountable for the mission outcome of the use case.,,"Section 3(b)(i) and footnote 21, accountable officials at the lowest appropriate level"
+Identification,Lifecycle Stage,Where the use case stands today.,Pre-deployment; Pilot; Deployed; Retired,Section 3(b)(v); Section 4(a)(i) on pilots
+Purpose and Output,Purpose and Expected Benefit,"The intended purpose and the expected benefit compared with the existing agency process, with metrics or qualitative analysis.",,Section 4(b)(ii)(A)
+Purpose and Output,AI Output,"What the AI produces: a score, classification, recommendation, draft, translation, or action.",,"Section 4(a), evaluation of the AI's specific output"
+Purpose and Output,Decision or Action Supported,"The agency decision or action the output feeds, and who is affected by it.",,"Section 5, definition of high-impact AI"
+Purpose and Output,Principal Basis,Whether the output serves as a principal basis for that decision or action. Explain the answer.,Yes; No,Section 4(a) and footnote 27
+Purpose and Output,Development Method,"Whether the AI is custom-developed, a commercial product or service, or both.",Custom-developed; Commercial product or service; Both,"Section 3(a)(i)(H), inventory of custom-developed AI code and data"
+Purpose and Output,"Vendor, Product, and Model","The vendor, product, and model version in use, so the entry can be updated after a significant modification.",,"Section 5, definition of significant modification"
+Purpose and Output,Data Summary,"The data used in design, development, training, testing, and operation, and its fitness for the intended purpose.",,Section 4(b)(ii)(B)
+Determination,Presumed High-Impact Category,"The Section 6 category letter that applies, or None.",None; a through o,Section 6
+Determination,High-Impact Determination,The agency's determination for this use case.,High-impact; Not high-impact; Determination pending,Section 3(a)(i)(F)(1); Section 4(a)
+Determination,Determination Rationale,The reasoning and the documentation behind the determination. A use case in a presumed category that is determined not high-impact needs written documentation to the CAIO.,,Section 4(a)
+Determination,Pilot Certification,For a pilot claiming the exemption from minimum practices: the CAIO certification date and how the four pilot conditions are met.,,"Section 4(a)(i), conditions A through D"
+Determination,Waiver,"Any CAIO waiver of a minimum practice: scope, date granted, date reported to OMB, and next annual certification date.",,Section 4(a)(ii) and (iii)
+Minimum Practices,Pre-Deployment Testing,"The testing completed before deployment and the risk mitigation plan. Note alternative methods used when source code, models, or data are not available.",,Section 4(b)(i)
+Minimum Practices,AI Impact Assessment,The date of the completed impact assessment and where it is filed.,,Section 4(b)(ii)
+Minimum Practices,Independent Reviewer,"The agency reviewer, not involved in development, who reviewed the impact assessment.",,Section 4(b)(ii)(F)
+Minimum Practices,Risk Acceptance,"The individual who signed the risk acceptance, and the date.",,Section 4(b)(ii)(G)
+Minimum Practices,Ongoing Monitoring,"How performance, security, and adverse impacts are monitored after deployment, and how often.",,Section 4(b)(iii)
+Minimum Practices,Operator Training,The training and assessment given to operators who interpret and act on the output.,,Section 4(b)(iv)
+Minimum Practices,Human Oversight and Fail-Safe,"The human oversight, intervention, and accountability in place, and the fail-safe where practicable.",,Section 4(b)(v)
+Minimum Practices,Remedy or Appeal,How an affected individual obtains timely human review and appeals a negative outcome.,,Section 4(b)(vi)
+Minimum Practices,Feedback Channel,How end users and the public submit feedback on the use case.,,Section 4(b)(vii); Section 8
+Records,Next Reassessment,"The scheduled date for the next periodic reassessment, and the trigger for reassessment after a significant modification.",,Section 4(b)(ii)(D)
+Records,Public Inventory Entry,"Whether the use case appears in the public version of the inventory, and the reason if it is withheld.",Yes; No,"Section 3(b)(v), public version of the inventory"
+Records,Last Reviewed,"The date this entry was last reviewed, and by whom.",,"Section 3(b)(v), inventory at least annually"
