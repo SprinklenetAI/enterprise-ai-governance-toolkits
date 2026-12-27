@@ -86,10 +86,7 @@ This repository is part of Sprinklenet's public open-source portfolio on GitHub:
 
 ## Licensing and Notices
 
-This repository uses a dual license documented in [LICENSE](LICENSE):
-
-- **Data and documentation (`data/`, `guides/`, `README.md`):** Creative Commons Attribution 4.0 International Public License ([LICENSE-CONTENT](LICENSE-CONTENT)).
-- **Scripts and workflows (`scripts/`, `.github/`):** Apache License, Version 2.0 ([LICENSE-CODE](LICENSE-CODE)).
+This repository is licensed under the **Apache License, Version 2.0** ([LICENSE](LICENSE)). Standalone workbooks and reference guides (`data/`, `guides/`, `README.md`) may also be reused under Creative Commons Attribution 4.0 International ([LICENSE-CONTENT](LICENSE-CONTENT)).
 
 Attribution details and non-legal-advice disclaimers appear in [NOTICE](NOTICE). For executive briefings on governed AI in production, subscribe to [Hold the Controls](https://newsletter.sprinklenet.com/). To discuss a six-week pilot, enterprise deployment, or federal task order, visit [sprinklenet.com/contact/](https://sprinklenet.com/contact/) or call `+1.305.684.3725`.
 

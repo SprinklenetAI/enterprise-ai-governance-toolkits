@@ -155,7 +155,7 @@ MARKDOWN_LINK_RE = re.compile(r"!?\[[^\]]*\]\(([^)]+)\)")
 FORBIDDEN_FILENAMES = {".env", ".DS_Store"}
 FORBIDDEN_SUFFIXES = {".pem", ".key", ".p12", ".pfx"}
 TEXT_SCAN_SUFFIXES = {".md", ".py", ".yml", ".yaml", ".csv", ".json", ".txt"}
-PROSE_EXEMPT_FILES = {"LICENSE-CODE", "LICENSE-CONTENT"}
+PROSE_EXEMPT_FILES = {"LICENSE", "LICENSE-CODE", "LICENSE-CONTENT"}
 
 
 def check_mode_0644(path: Path, errors: list[str]) -> None:

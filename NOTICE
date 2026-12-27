@@ -2,10 +2,9 @@ Enterprise AI Governance Toolkits
 Copyright 2026 Sprinklenet
 
 This repository packages Sprinklenet's ungated enterprise and federal AI
-governance workbooks, model retirement dataset, and Markdown reference guides
-under the Creative Commons Attribution 4.0 International Public License
-(LICENSE-CONTENT), alongside validation and automation scripts licensed under
-the Apache License, Version 2.0 (LICENSE-CODE).
+governance workbooks, model retirement dataset, Markdown reference guides, and
+validation scripts under the Apache License, Version 2.0 (LICENSE). Standalone
+data and documentation files may also be reused under CC-BY-4.0 (LICENSE-CONTENT).
 
 Knowledge Spaces is a separate commercial service and proprietary platform
 operated by Sprinklenet. Access to Knowledge Spaces, managed operations, and
